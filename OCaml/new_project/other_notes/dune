@@ -1,0 +1,7 @@
+(env
+ (dev
+  (flags (:standard -w -32-38))))
+
+(executable
+ (name m2_final)
+ (libraries new_project))

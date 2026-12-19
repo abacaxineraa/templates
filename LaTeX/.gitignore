@@ -1,0 +1,8 @@
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.synctex.gz
+
+.direnv/cards_pao/cards.pdf
+cards_pao/cards copy.pdf

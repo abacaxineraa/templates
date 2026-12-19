@@ -1,0 +1,7 @@
+{
+    "explorer.excludeGitIgnore": true,
+  "java.enabled": false,
+  "java.import.gradle.enabled": false,
+  "gradle.enabled": false,
+  "java.project.importOnFirstTimeStartup": "disabled"
+}
