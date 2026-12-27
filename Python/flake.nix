@@ -24,6 +24,7 @@
             packages = with pkgs; [
               python312
               poetry
+              stdenv.cc.cc.lib
               ruff
               pyright
               postgresql
@@ -36,6 +37,7 @@
             shellHook = ''
               export PYTHONPATH="$PWD:$PYTHONPATH"
               export POETRY_VIRTUALENVS_IN_PROJECT=true
+              export LD_LIBRARY_PATH="${pkgs.lib.makeLibraryPath [ pkgs.stdenv.cc.cc.lib ]}:$LD_LIBRARY_PATH"
             '';
           };
         });
