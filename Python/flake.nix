@@ -21,14 +21,7 @@
         devShells = forEachSupportedSystem ({ pkgs }: {
           default = pkgs.mkShell {
             venvDir = ".venv";            
-            packages = with pkgs; [ python312 poetry ] ++
-                                  (with pkgs.python311Packages; [
-                                    python-lsp-server
-                                    pip
-                                    venvShellHook
-                                    numpy
-                                  ]);
-          };
+            packages = with pkgs; [ python312 poetry ];};
           poetry = pkgs.mkShell {
             packages = [ pkgs.poetry ];
           };
